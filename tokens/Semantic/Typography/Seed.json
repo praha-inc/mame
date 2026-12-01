@@ -1,0 +1,152 @@
+{
+  "Seed": {
+    "Body": {
+      "Default": {
+        "Regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Regular}",
+            "fontSize": "{FontSize100}",
+            "lineHeight": "{LineHeight180}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "本文（デフォルト）"
+        },
+        "Strong": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Bold}",
+            "fontSize": "{FontSize100}",
+            "lineHeight": "{LineHeight180}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "本文の中で、短い項目や語句を強調する"
+        }
+      },
+      "Compact": {
+        "Regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Regular}",
+            "fontSize": "{FontSize100}",
+            "lineHeight": "{LineHeight150}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "密度の高い本文。\n表や一覧など、繰り返す情報をコンパクトに読み比べるための本文。"
+        },
+        "Strong": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Regular}",
+            "fontSize": "{FontSize100}",
+            "lineHeight": "{LineHeight150}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "密度の高い本文の中で、短い項目や語句を強調する"
+        }
+      }
+    },
+    "Heading": {
+      "Page": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Bold}",
+          "fontSize": "{FontSize600}",
+          "lineHeight": "{LineHeight150}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "画面やページの主題を示す最上位の見出し。現在どこにいるかを伝える。"
+      },
+      "Section": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Bold}",
+          "fontSize": "{FontSize400}",
+          "lineHeight": "{LineHeight150}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "ページ内の情報をまとまりごとに区切る見出し。内容を探しやすくする。"
+      }
+    },
+    "Label": {
+      "Regular": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Regular}",
+          "fontSize": "{FontSize75}",
+          "lineHeight": "{LineHeight140}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "操作、入力項目、選択肢、短い状態などの名前を示す"
+      },
+      "Strong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Bold}",
+          "fontSize": "{FontSize75}",
+          "lineHeight": "{LineHeight140}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "アクションボタン（CTA）など、ラベルを強調し、操作や選択した項目を見つけやすくする"
+      }
+    },
+    "Caption": {
+      "Default": {
+        "Regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Regular}",
+            "fontSize": "{FontSize50}",
+            "lineHeight": "{LineHeight180}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "主な内容に添える、短い補足情報"
+        },
+        "Strong": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Bold}",
+            "fontSize": "{FontSize50}",
+            "lineHeight": "{LineHeight180}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "補足情報の中で、一部の語句や項目を強調する"
+        }
+      },
+      "Compact": {
+        "Regular": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Regular}",
+            "fontSize": "{FontSize50}",
+            "lineHeight": "{LineHeight150}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "表や一覧など限られた領域に繰り返し添える、短い補足情報"
+        },
+        "Strong": {
+          "$type": "typography",
+          "$value": {
+            "fontFamily": "{Sans-serif}",
+            "fontWeight": "{Bold}",
+            "fontSize": "{FontSize50}",
+            "lineHeight": "{LineHeight150}",
+            "letterSpacing": "{LetterSpacing0}"
+          },
+          "$description": "密度の高い補足情報の中で、短い項目や語句を強調する"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "Sans-serif": {
+    "$type": "fontFamilies",
+    "$value": "Hiragino Sans"
+  },
+  "Serif": {
+    "$type": "fontFamilies",
+    "$value": "Noto Serif JP"
+  },
+  "Regular": {
+    "$type": "fontWeights",
+    "$value": "300"
+  },
+  "Bold": {
+    "$type": "fontWeights",
+    "$value": "700"
+  },
+  "FontSize50": {
+    "$type": "fontSizes",
+    "$value": "12.6px"
+  },
+  "FontSize75": {
+    "$type": "fontSizes",
+    "$value": "14.2px"
+  },
+  "FontSize100": {
+    "$type": "fontSizes",
+    "$value": "16px"
+  },
+  "FontSize200": {
+    "$type": "fontSizes",
+    "$value": "18.0px"
+  },
+  "FontSize300": {
+    "$type": "fontSizes",
+    "$value": "20.3px"
+  },
+  "FontSize400": {
+    "$type": "fontSizes",
+    "$value": "22.8px"
+  },
+  "FontSize500": {
+    "$type": "fontSizes",
+    "$value": "25.6px"
+  },
+  "FontSize600": {
+    "$type": "fontSizes",
+    "$value": "28.8px"
+  },
+  "FontSize700": {
+    "$type": "fontSizes",
+    "$value": "32.4px"
+  },
+  "FontSize900": {
+    "$type": "fontSizes",
+    "$value": "41.1px"
+  },
+  "LineHeight140": {
+    "$type": "lineHeights",
+    "$value": "140%",
+    "$description": "ラベル"
+  },
+  "LineHeight150": {
+    "$type": "lineHeights",
+    "$value": "150%",
+    "$description": "見出し、密度の高い本文や補足"
+  },
+  "LineHeight180": {
+    "$type": "lineHeights",
+    "$value": "180%",
+    "$description": "本文（デフォルト）"
+  },
+  "LineHeight200": {
+    "$type": "lineHeights",
+    "$value": "200%",
+    "$description": "行間を広く確保する必要がある読解用途"
+  },
+  "LetterSpacing0": {
+    "$type": "letterSpacing",
+    "$value": "0"
+  },
+  "Heavy": {
+    "Regular": {
+      "$type": "fontWeights",
+      "$value": "400",
+      "$description": "欧文またはSerifに適応"
+    }
+  }
+}

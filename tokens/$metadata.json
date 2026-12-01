@@ -1,5 +1,8 @@
 {
   "tokenSetOrder": [
-    "global"
+    "Primitive/Typography",
+    "Semantic/Typography/Seed",
+    "Semantic/Typography/Bloom",
+    "Component/Typography"
   ]
 }

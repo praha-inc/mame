@@ -1,0 +1,40 @@
+{
+  "Bloom": {
+    "Heading": {
+      "Hero": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Bold}",
+          "fontSize": "{FontSize900}",
+          "lineHeight": "{LineHeight150}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "ページの中心となるメッセージを伝える、紹介・販促用の主見出し"
+      },
+      "Section": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Bold}",
+          "fontSize": "{FontSize600}",
+          "lineHeight": "{LineHeight150}",
+          "letterSpacing": "{LetterSpacing0}"
+        },
+        "$description": "特徴や魅力をまとまりごとに紹介する見出し"
+      }
+    },
+    "Body": {
+      "Lead": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{Sans-serif}",
+          "fontWeight": "{Regular}",
+          "fontSize": "{FontSize300}",
+          "lineHeight": "{LineHeight150}"
+        },
+        "$description": "見出しを補い、内容への理解や興味につなげる短い導入文"
+      }
+    }
+  }
+}
