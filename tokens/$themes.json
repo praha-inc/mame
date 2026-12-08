@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cdad6519e3d49c1c0a622bce6db9da34a0924db7",
+    "name": "figma",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "Primitive/Typography": "enabled",
+      "Semantic/Typography/Seed": "enabled",
+      "Semantic/Typography/Bloom": "enabled",
+      "Component/Typography": "enabled",
+      "Primitive/Typography/FontFamily/Figma": "enabled"
+    },
+    "group": "platform",
+    "$figmaVariableReferences": {}
+  },
+  {
+    "id": "0f91bf20d20858d262a631ea0ad9dc4c0289a703",
+    "name": "code",
+    "$figmaStyleReferences": {},
+    "selectedTokenSets": {
+      "Primitive/Typography": "enabled",
+      "Semantic/Typography/Seed": "enabled",
+      "Semantic/Typography/Bloom": "enabled",
+      "Component/Typography": "enabled"
+    },
+    "group": "platform",
+    "$figmaVariableReferences": {}
+  }
+]
