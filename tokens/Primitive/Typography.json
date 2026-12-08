@@ -1,12 +1,4 @@
 {
-  "Sans": {
-    "$type": "fontFamilies",
-    "$value": "Arial, Roboto, \"Hiragino Sans\", \"Yu Gothic UI\", \"Noto Sans CJK JP\", sans-serif;"
-  },
-  "Serif": {
-    "$type": "fontFamilies",
-    "$value": "\"Noto Serif JP\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif CJK JP\", serif;"
-  },
   "Regular": {
     "$type": "fontWeights",
     "$value": "300"
