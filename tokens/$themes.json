@@ -15,14 +15,14 @@
   },
   {
     "id": "0f91bf20d20858d262a631ea0ad9dc4c0289a703",
-    "name": "code",
+    "name": "web",
     "$figmaStyleReferences": {},
     "selectedTokenSets": {
       "Primitive/Typography": "enabled",
       "Semantic/Typography/Seed": "enabled",
       "Semantic/Typography/Bloom": "enabled",
       "Component/Typography": "enabled",
-      "Primitive/FontFamily/Code": "enabled"
+      "Primitive/FontFamily/Web": "enabled"
     },
     "$figmaVariableReferences": {},
     "group": "platform"

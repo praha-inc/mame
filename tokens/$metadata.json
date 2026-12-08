@@ -1,7 +1,7 @@
 {
   "tokenSetOrder": [
     "Primitive/Typography",
-    "Primitive/FontFamily/Code",
+    "Primitive/FontFamily/Web",
     "Primitive/FontFamily/Figma",
     "Semantic/Typography/Seed",
     "Semantic/Typography/Bloom",
