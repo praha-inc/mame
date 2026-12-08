@@ -23,14 +23,6 @@
             "letterSpacing": "{LetterSpacing0}"
           },
           "$description": "本文の中で、短い項目や語句を強調する"
-        },
-        "Test": {
-          "$type": "typography",
-          "$value": {
-            "fontFamily": "{Sans}",
-            "fontWeight": "{Bold}",
-            "fontSize": "{FontSize700}"
-          }
         }
       },
       "Compact": {
