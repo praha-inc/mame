@@ -1,11 +1,11 @@
 {
-  "Sans-serif": {
+  "Sans": {
     "$type": "fontFamilies",
-    "$value": "Hiragino Sans"
+    "$value": "Arial, Roboto, \"Hiragino Sans\", \"Yu Gothic UI\", \"Noto Sans CJK JP\", sans-serif;"
   },
   "Serif": {
     "$type": "fontFamilies",
-    "$value": "Noto Serif JP"
+    "$value": "\"Noto Serif JP\", \"Hiragino Mincho ProN\", \"Yu Mincho\", \"Noto Serif CJK JP\", serif;"
   },
   "Regular": {
     "$type": "fontWeights",
@@ -51,9 +51,13 @@
     "$type": "fontSizes",
     "$value": "32.4px"
   },
-  "FontSize900": {
+  "FontSize800": {
     "$type": "fontSizes",
     "$value": "41.1px"
+  },
+  "FontSize900": {
+    "$type": "fontSizes",
+    "$value": "46.2px"
   },
   "LineHeight140": {
     "$type": "lineHeights",
@@ -79,7 +83,7 @@
     "$type": "letterSpacing",
     "$value": "0"
   },
-  "Heavy": {
+  "Latin-Serif": {
     "Regular": {
       "$type": "fontWeights",
       "$value": "400",

@@ -4,9 +4,9 @@
       "Hero": {
         "$type": "typography",
         "$value": {
-          "fontFamily": "{Sans-serif}",
+          "fontFamily": "{Figma-Japanese.Sans}",
           "fontWeight": "{Bold}",
-          "fontSize": "{FontSize900}",
+          "fontSize": "{FontSize800}",
           "lineHeight": "{LineHeight150}",
           "letterSpacing": "{LetterSpacing0}"
         },
@@ -15,7 +15,7 @@
       "Section": {
         "$type": "typography",
         "$value": {
-          "fontFamily": "{Sans-serif}",
+          "fontFamily": "{Figma-Japanese.Sans}",
           "fontWeight": "{Bold}",
           "fontSize": "{FontSize600}",
           "lineHeight": "{LineHeight150}",
@@ -28,7 +28,7 @@
       "Lead": {
         "$type": "typography",
         "$value": {
-          "fontFamily": "{Sans-serif}",
+          "fontFamily": "{Figma-Japanese.Sans}",
           "fontWeight": "{Regular}",
           "fontSize": "{FontSize300}",
           "lineHeight": "{LineHeight150}"

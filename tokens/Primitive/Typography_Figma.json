@@ -1,0 +1,18 @@
+{
+  "Figma-Japanese": {
+    "Sans": {
+      "$type": "fontFamilies",
+      "$value": "Hiragino Sans"
+    },
+    "Serif": {
+      "$type": "fontFamilies",
+      "$value": "Noto Serif JP"
+    }
+  },
+  "Figma-Latin": {
+    "Sans": {
+      "$type": "fontFamilies",
+      "$value": "Arial"
+    }
+  }
+}
